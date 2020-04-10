@@ -5,7 +5,7 @@ const { CleanWebpackPlugin } = require('clean-webpack-plugin')
 
 module.exports = {
     // This path is also bit weird for instance, if I move the file index.js into src/client and change the path accordingly: ./src/client/index.js it won't work
-    entry: './src/index.js',
+    entry: './src/client/index.js',
     mode: 'development',
     devtool: 'source-map',
     stats: 'verbose',
