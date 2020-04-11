@@ -7,6 +7,7 @@ import './styles/form.scss'
 import './styles/header.scss'
 import './styles/footer.scss'
 
+console.log(checkForName);
 
 export {
     checkForName,
