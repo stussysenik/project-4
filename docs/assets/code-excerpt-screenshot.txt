@@ -1,0 +1,17 @@
+Repository: project-4
+Generated: 2026-03-03
+
+Source: src/client/index.js
+
+import { checkForName } from './js/nameChecker'
+import { handleSubmit } from './js/formHandler'
+import './styles/resets.scss'
+import './styles/base.scss'
+import './styles/form.scss'
+import './styles/header.scss'
+import './styles/footer.scss'
+console.log(checkForName);
+export {
+    checkForName,
+    handleSubmit
+}
